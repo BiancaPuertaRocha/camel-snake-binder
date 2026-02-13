@@ -1,7 +1,7 @@
 package com.example;
 
 import io.micronaut.http.annotation.Controller;
-import microservice.a.example.api.DefaultApi;
+import com.example.api.DefaultApi;
 
 @Controller("/demo")
 public class TestController implements DefaultApi {
